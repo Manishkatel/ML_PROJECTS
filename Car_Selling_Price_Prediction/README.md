@@ -23,3 +23,30 @@ are dropped, leaving 7,906.
 |---|---|---|
 | Random forest | 0.9918 | **0.9706** |
 | Linear regression | 0.69 | 0.67 |
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Car_Selling_Price_Prediction.ipynb
+```
+
+The notebook was written for Google Colab and reads the CSV from Google Drive. Locally, change the path in
+`pd.read_csv` to `../data/car_details.csv` and the pickle path to a local folder.
+
+The original repository also linked a Django site (`mysite`) that served the model. It was stored as a git submodule
+pointer without its files, so it is not included here.
+
+## Folder structure
+
+```
+Car_Selling_Price_Prediction/
+├── README.md
+├── requirements.txt
+├── data/
+│   └── car_details.csv
+└── notebooks/
+    └── Car_Selling_Price_Prediction.ipynb
+```
+
+Originally developed in [Car_SellingPrice_Pred](https://github.com/Manishkatel/Car_SellingPrice_Pred).
