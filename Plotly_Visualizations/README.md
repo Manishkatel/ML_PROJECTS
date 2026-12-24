@@ -14,3 +14,24 @@ year and gender.
 - The `relative`, `overlay` and `group` bar modes
 - Opacity, custom colour maps (`color_discrete_map`) and continuous colour scales
 - Hover data, text labels and facets on the same data
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Plotly_Visualizations.ipynb
+```
+
+The charts are interactive, so they show when the notebook is run; GitHub's notebook preview does not display them.
+
+## Folder structure
+
+```
+Plotly_Visualizations/
+├── README.md
+├── requirements.txt
+└── notebooks/
+    └── Plotly_Visualizations.ipynb
+```
+
+Originally developed in [plotly_project](https://github.com/Manishkatel/plotly_project).
