@@ -17,3 +17,47 @@ styled with PureCSS and [`static/index.css`](static/index.css).
   and limits, and a volume for the app.
 - [`.vscode/k8s/service.yaml`](.vscode/k8s/service.yaml): a Service that exposes the pods.
 - `.vscode/launch.json` and `tasks.json`: VS Code tasks to build and debug the container.
+
+## How to run
+
+Locally:
+
+```bash
+pip install -r requirements.txt
+python app/app.py
+```
+
+With Docker:
+
+```bash
+docker build -t bmi-app .
+docker run -p 5000:5000 bmi-app
+```
+
+Then open http://localhost:5000.
+
+## Folder structure
+
+```
+ML_Model_Deployment/
+├── README.md
+├── Dockerfile
+├── .dockerignore
+├── requirements.txt
+├── deploy-example.yaml
+├── app/
+│   └── app.py
+├── templates/
+│   └── bmi_calculator.html
+├── static/
+│   └── index.css
+└── .vscode/
+    ├── deploy-example.yaml
+    ├── launch.json
+    ├── tasks.json
+    └── k8s/
+        ├── deployment.yaml
+        └── service.yaml
+```
+
+Originally developed in [model_deployment_project](https://github.com/Manishkatel/model_deployment_project).
