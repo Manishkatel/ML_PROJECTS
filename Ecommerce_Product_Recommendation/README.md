@@ -35,3 +35,26 @@ features lift the precision on bad reviews to 0.76.
 The second notebook, `Sentiment_Analysis.ipynb`, is a small three-class sentiment test (negative, neutral, positive)
 on 26 hotel reviews with TF-IDF, a decision tree and naive Bayes. Its test set has only 5 reviews, so its scores
 (decision tree 0.60, naive Bayes 0.00) are not meaningful.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Product_Rating_from_Reviews.ipynb
+```
+
+The main notebook downloads its data. `Sentiment_Analysis.ipynb` asks for a `reviews.csv` file through Google Colab's
+upload; locally, read the file from a path instead.
+
+## Folder structure
+
+```
+Ecommerce_Product_Recommendation/
+├── README.md
+├── requirements.txt
+└── notebooks/
+    ├── Product_Rating_from_Reviews.ipynb
+    └── Sentiment_Analysis.ipynb
+```
+
+Originally developed in [Ecommerce_Product_Recommendation_Using_Reviews](https://github.com/Manishkatel/Ecommerce_Product_Recommendation_Using_Reviews).
