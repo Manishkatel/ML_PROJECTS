@@ -22,3 +22,24 @@ NO2, CO, O3, temperature, pressure, dew point, rain, wind direction and wind spe
 - PM2.5 is most strongly correlated with CO (0.80) and NO2 (0.72), and slightly negatively with O3 (-0.10).
 - The highest hourly PM2.5 in 2014-2016 was 881, in February.
 - Missing values per column range from 43 (wind speed) to 2,012 (CO) out of 35,064 rows.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Pollution_Analysis.ipynb
+```
+
+The notebook downloads the data to `/tmp/aq`. On Windows, change that path to a local folder.
+
+## Folder structure
+
+```
+Pollution_Analysis/
+├── README.md
+├── requirements.txt
+└── notebooks/
+    └── Pollution_Analysis.ipynb
+```
+
+Originally developed in [Pollution_Analysis_Project](https://github.com/Manishkatel/Pollution_Analysis_Project).
