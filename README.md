@@ -45,6 +45,18 @@ notebooks download their data themselves.
 
 ## Running a project
 
+Set up a virtual environment first, so each project's packages stay separate:
+
+```bash
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS / Linux
+source .venv/bin/activate
+```
+
+Then install and open the project you want:
+
 ```bash
 git clone https://github.com/Manishkatel/ML_PROJECTS.git
 cd ML_PROJECTS/<project folder>
