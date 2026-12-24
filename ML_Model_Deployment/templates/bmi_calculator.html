@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>BMI Calculator</title>
+        <meta name="description" content="BMI Calculator Application">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- PureCSS stylesheet -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css" 
+              integrity="sha384-X38yfunGUhNzHpBaEBsWLO+A0HDYOQi8ufWDkZ0k9e0E/Xz/tH3II7uKZ9msv++Ls" 
+              crossorigin="anonymous">
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+    </head>
+    <body>
+        <h1>BMI Calculator</h1>
+        <div class="main">
+            <form class="pure-form" method="POST" action="/">
+                <label for="weight">Enter your weight in kgs:</label><br>
+                <input type="text" id="weight" name="weight" required><br> 
+
+                <label for="height">Enter your height in cms:</label><br>
+                <input type="text" id="height" name="height" required><br>
+
+                <button type="submit" class="pure-button pure-button-primary">Submit</button>
+            </form>
+        </div>
+        <br>
+        <div class="main">
+            {% if bmi %}
+                <p>Your BMI is <strong>{{ bmi }}</strong></p>
+            {% endif %}
+        </div>
+    </body>
+</html>
+
+
