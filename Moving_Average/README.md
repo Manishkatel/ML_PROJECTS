@@ -30,3 +30,22 @@ Root mean squared error of the one-month-ahead forecast:
 | Exponential smoothing, alpha 0.3 | 65.22 |
 
 Exponential smoothing with alpha 0.7, which weights recent months most, gives the lowest error.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Moving_Average.ipynb
+```
+
+## Folder structure
+
+```
+Moving_Average/
+├── README.md
+├── requirements.txt
+└── notebooks/
+    └── Moving_Average.ipynb
+```
+
+Originally developed in [Moving_Average](https://github.com/Manishkatel/Moving_Average).
