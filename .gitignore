@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Saved models and large outputs
+*.pickle
+*.pkl
+*.h5
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
