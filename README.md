@@ -1,6 +1,6 @@
 # ML Projects
 
-My machine learning projects in one place: recommendation systems, time-series forecasting, computer vision,
+My machine learning projects in one place: recommendation systems, time-series forecasting, hidden Markov models, computer vision,
 classification and regression, data visualization, and deploying a model as a web app. Each project has its own
 folder with a README (what it does, the data, the approach, the results and how to run it), a `requirements.txt`
 and its notebooks.
@@ -20,6 +20,7 @@ and its notebooks.
 | 9 | [Car Selling Price Prediction](Car_Selling_Price_Prediction) | Predicts used car selling prices with a random forest and compares it with linear regression | Feature extraction, random forest, linear regression |
 | 10 | [ML Model Deployment](ML_Model_Deployment) | A Flask BMI calculator packaged with Docker and Kubernetes files, as a template for deploying models | Flask, Docker, gunicorn, Kubernetes |
 | 11 | [E-commerce Product Recommendation from Reviews](Ecommerce_Product_Recommendation) | Predicts whether a customer recommends a clothing product from the text of their review | Text features, TextBlob sentiment, bag of words, logistic regression |
+| 12 | [Hidden Markov Model](Hidden_Markov_Model) | Trains a 2-state hidden Markov model with Baum-Welch and scores new sequences | hmmlearn, Baum-Welch, forward algorithm |
 
 ## Repository layout
 
@@ -38,6 +39,7 @@ ML_PROJECTS/
 ├── Car_Selling_Price_Prediction/
 ├── ML_Model_Deployment/
 ├── Ecommerce_Product_Recommendation/
+├── Hidden_Markov_Model/
 ```
 
 Inside each project, notebooks are in `notebooks/` and datasets that are small enough to keep are in `data/`. Most
