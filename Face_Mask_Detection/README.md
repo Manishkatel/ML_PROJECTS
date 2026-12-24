@@ -19,3 +19,24 @@ are not included in this repository.
 ## Results
 
 Validation accuracy: **87.70%**.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Face_Mask_Detection.ipynb
+```
+
+Set `dataset_path` in the notebook to the folder that holds the CSV files and the `train` and `test` image folders.
+
+## Folder structure
+
+```
+Face_Mask_Detection/
+├── README.md
+├── requirements.txt
+└── notebooks/
+    └── Face_Mask_Detection.ipynb
+```
+
+Originally developed in [Face_Mask_Detection_Model](https://github.com/Manishkatel/Face_Mask_Detection_Model).
