@@ -28,3 +28,22 @@ The selected model is ARIMA(1,0,1)(1,0,0)[12]. Forecast against actual demand:
 | August 2017 | 6,711.7 | 8,938.7 |
 
 The forecast follows the summer peak but runs above the actual demand.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Time_Series_Auto_ARIMA.ipynb
+```
+
+## Folder structure
+
+```
+Time_Series_Auto_ARIMA/
+├── README.md
+├── requirements.txt
+└── notebooks/
+    └── Time_Series_Auto_ARIMA.ipynb
+```
+
+Originally developed in [Time_Series_Auto_Arima](https://github.com/Manishkatel/Time_Series_Auto_Arima).
