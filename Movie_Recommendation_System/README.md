@@ -22,3 +22,25 @@ title, tagline, overview and popularity columns are used. After dropping movies 
 For *Minions*, the most popular movie in the data, the recommender returns *Despicable Me 2*, *Despicable Me*,
 *Teenage Mutant Ninja Turtles: Out of the Shadows*, *Superman* and *Rise of the Guardians*. The notebook prints the
 top five recommendations for 15 popular movies, including *Interstellar*, *The Dark Knight* and *Pulp Fiction*.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/Movie_Recommendation_System.ipynb
+```
+
+The notebook downloads the dataset and the NLTK data it needs, so no files have to be added. It also runs on Google
+Colab.
+
+## Folder structure
+
+```
+Movie_Recommendation_System/
+├── README.md
+├── requirements.txt
+└── notebooks/
+    └── Movie_Recommendation_System.ipynb
+```
+
+Originally developed in [Movie_Recommendation_Model](https://github.com/Manishkatel/Movie_Recommendation_Model).
