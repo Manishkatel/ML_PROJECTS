@@ -7,3 +7,15 @@ Predicts whether a water sample is safe to drink from its chemical and physical 
 [`data/drinking_water_potability.csv`](data/drinking_water_potability.csv): water quality metrics for 3,276 water
 bodies: pH, hardness, solids, chloramines, sulfate, conductivity, organic carbon, trihalomethanes, turbidity, and the
 label `Potability` (1 = safe to drink).
+
+## Approach
+
+1. Fill the missing values of pH, sulfate and trihalomethanes with the column mean.
+2. Explore the data with count plots, pairplots, box plots and a correlation heatmap.
+3. Rank the features with an extra-trees classifier.
+4. Split 70 / 30 and train logistic regression, a support vector machine and a random forest, reporting the
+   classification report, ROC AUC and confusion matrix for each.
+5. Run H2O AutoML (up to 10 models, 300 seconds, 2-fold cross-validation) on an 80 / 20 split, look at the
+   leaderboard and the stacked ensemble, and predict on the test split.
+
+The saved notebook has no cell outputs, so run it to see the scores.
